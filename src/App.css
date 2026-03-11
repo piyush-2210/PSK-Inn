@@ -1,0 +1,1 @@
+/* We will rely solely on index.css for global styles. Component specific css can be modular using clsx or styled inline via style prop if needed, or normal CSS. We will just leave this empty to keep things clean and use index.css instead. */
